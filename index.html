@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuli Ochoa - Portafolio</title>
+  <meta name="description" content="Diseñadora gráfica especializada en ilustración y diseño 3D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+  <span class="close-lightbox" onclick="cerrarLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">
+      <img src="images/logo sin fondo yul.png" alt="YUL Logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <nav class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#sobre-mi">Sobre mi</a></li>
+      <li><a href="#ilustracion">Ilustración</a></li>
+      <li><a href="#diseno-3d">Diseño 3d</a></li>
+      <li><a href="#fotografia">Fotografía</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-categories">
+        <span>DISEÑO 3D</span>
+        <span>ILUSTRACIÓN</span>
+        <span>FOTOGRAFIA</span>
+      </div>
+      <h1 class="hero-title">YULI OCHOA</h1>
+    </div>
+  </section>
+
+  <!-- Diseño 3D Section -->
+  <section class="section section-light" id="diseno-3d">
+    <div class="section-container">
+      <h2 class="vertical-title">DISEÑO 3D</h2>
+      <div class="projects-grid">
+        <div class="project-card" onclick="mostrarProyecto('proyecto-templo')">
+          <div class="project-image">
+            <img src="images/TEMPLO RENDER.jpg" alt="Templo bizantino">
+            <span class="project-overlay-text">
+              TEMPLO
+            </span>
+          </div>
+          <h4 class="project-title">Templo</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-ozzy')">
+          <div class="project-image">
+            <img src="images/ozzy proyectointegrador2.jpg" alt="Ozzy Osbourne">
+            <span class="project-overlay-text">
+              OZZY 
+            </span>
+          </div>
+          <h4 class="project-title">Ozzy Osbourne</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-ciudad')">
+          <div class="project-image">
+            <img src="images/camara010025.jpg" alt="Ciudad">
+            <span class="project-overlay-text">
+              CIUDAD
+            </span>
+          </div>
+          <h4 class="project-title">Ciudad</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-detail" id="proyecto-templo">
+
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">templo</h2>
+      <div class="project-detail-image">
+        <img src="images/TEMPLO RENDER.jpg">
+      </div>
+      <div class="project-detail-info">
+        <!-- <h2>TEMPLO</h2> -->
+        <p>
+          templo bizantino, inspirado en la arquitectura de iglesias del este de Europa o Rusia. 
+        </p>
+        <!-- <p>
+          Aquí puedes agregar proceso,
+          renders, herramientas o descripción.
+        </p> -->
+      </div>
+    </div>
+
+  </section>
+  <section class="project-detail" id="proyecto-ozzy">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">ozzy</h2>
+      <div class="project-gallery">
+
+  <img src="images/ozzy proyectointegrador.jpg" onclick="abrirLightbox(this.src)">
+
+  <img src="images/ozzy proyectointegrador2.jpg" onclick="abrirLightbox(this.src)">
+
+  <img src="images/ozzy proyectointegrador4.jpg" onclick="abrirLightbox(this.src)">
+
+  <video muted loop playsinline class="gallery-video" onclick="this.paused ? this.play() : this.pause()">
+  <source src="images/Caja_ozzyfn.mp4" type="video/mp4">
+</video>
+
+</div>
+      <!-- <div class="project-detail-info">
+        <h2>OZZY OSBOURNE</h2>
+        <p>
+          Proyecto de modelado e ilustración 3D.
+        </p>
+        <p>
+          Aquí puedes agregar proceso creativo,
+          materiales o referencias.
+        </p>
+      </div> -->
+    </div>
+
+  </section>
+  <section class="project-detail" id="proyecto-ciudad">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">Ciudad</h2>
+      <div class="project-gallery">
+
+  <img src="images/camara010025.jpg" onclick="abrirLightbox(this.src)">
+
+  <img src="images/camara030172.jpg" onclick="abrirLightbox(this.src)">
+
+  <img src="images/camara030239.jpg" onclick="abrirLightbox(this.src)">
+
+  <video muted loop playsinline class="gallery-video" onclick="this.paused ? this.play() : this.pause()">
+  <source src="images/carritos.mp4" type="video/mp4">
+</video>
+
+</div>
+      <!-- <div class="project-detail-info">
+        <h2>CIUDAD</h2>
+        <p>
+          Exploración de espacios y composición.
+        </p>
+        <p>
+          Aquí puedes agregar renders,
+          concepto y desarrollo.
+        </p>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- Ilustración Section -->
+  <section class="section section-light" id="ilustracion">
+    <div class="section-container">
+      <h2 class="vertical-title">ILUSTRACIÓN</h2>
+      <div class="projects-grid">
+        <div class="project-card" onclick="mostrarProyecto('proyecto-lolla')">
+          <div class="project-image">
+            <img src="images/cartel psicodelico.png" alt="Lolla palooza">
+            <span class="project-overlay-text">
+              PALOOZA
+            </span>
+          </div>
+          <h4 class="project-title">Lolla palooza</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-motas')">
+          <div class="project-image">
+            <img src="images/motas_page-0001.jpg" alt="Motas">
+            <span class="project-overlay-text">
+              MOTAS
+            </span>
+          </div>
+          <h4 class="project-title">Motas</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-redbull')">
+          <div class="project-image">
+            <img src="images/redbull+bauhause.jpg" alt="Redbull">
+            <span class="project-overlay-text">
+              REDBULL
+            </span>
+          </div>
+          <h4 class="project-title">Redbull</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-detail" id="proyecto-lolla">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">palooza</h2>
+      <div class="project-detail-image">
+        <img src="images/cartel psicodelico.png">
+      </div>
+      <div class="project-detail-info">
+        <!-- <h2>LOLLAPALOOZA</h2> -->
+        <!-- <p>
+          Proyecto de ilustración aplicado a identidad visual.
+        </p> -->
+        <p>Este cartel para el LolaPaloza Fest celebra la estética psicodélica con una explosión de color, formas orgánicas y tipografía vibrante. La ilustración transmite la energía libre y festiva del evento, evocando el espíritu de los grandes festivales musicales y la cultura visual de los años 60 y 70.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="project-detail" id="proyecto-motas">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">motas</h2>
+      <div class="project-gallery">
+
+  <img src="images/MOSTAS POSE.png" onclick="abrirLightbox(this.src)">
+
+  <img src="images/motas_page-0001.jpg" onclick="abrirLightbox(this.src)">
+
+      </div>
+      <!-- <div class="project-detail-info">
+        <h2>MOTAS</h2>
+        <p>
+          Exploración gráfica e ilustración.
+        </p>
+        <p>
+          Agrega aquí proceso,
+          bocetos o resultado final.
+        </p>
+      </div> -->
+    </div>
+  </section>
+  <section class="project-detail" id="proyecto-redbull">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">Redbull</h2>
+      <div class="project-detail-image">
+        <img src="images/redbull+bauhause.jpg">
+      </div>
+      <div class="project-detail-info">
+        <!-- <h2>REDBULL</h2> -->
+        <!-- <p>
+          Proyecto ilustrado orientado a comunicación visual.
+        </p> -->
+        <p>
+          Esta pieza surge de la fusión entre la energía icónica de Red Bull y la estética del movimiento Bauhaus. A partir del boceto inicial de otra persona, se desarrolló una composición geométrica y cromática que combina funcionalidad y arte, transformando un objeto cotidiano en una obra gráfica moderna y vibrante.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fotografía Section -->
+  <section class="section section-light" id="fotografia">
+    <div class="section-container">
+      <h2 class="vertical-title">FOTOGRAFÍA</h2>
+      <div class="projects-grid">
+        <div class="project-card" onclick="mostrarProyecto('proyecto-moda-urbana')">
+          <div class="project-image">
+            <img src="images/WhatsApp Image 2026-05-14 at 12.51.18.jpeg" alt="Moda urbana">
+            <span class="project-overlay-text">
+              MODA URBANA
+            </span>
+          </div>
+          <h4 class="project-title">moda urbana</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-producto')">
+          <div class="project-image">
+            <img src="images/WhatsApp Image 2026-05-14 at 12.40.37.jpeg" alt="Producto">
+            <span class="project-overlay-text">
+              PRODUCTO
+            </span>
+          </div>
+          <h4 class="project-title">producto</h4>
+        </div>
+        <div class="project-card" onclick="mostrarProyecto('proyecto-moda-sostenible')">
+          <div class="project-image">
+            <img src="images/WhatsApp Image 2026-04-17 at 16.22.41.jpeg" alt="Moda sostenible">
+            <span class="project-overlay-text">
+              SOSTENIBLE
+            </span>
+          </div>
+          <h4 class="project-title">Moda sostenible</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-detail" id="proyecto-moda-urbana">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">MODA URBANA</h2>
+      <div class="project-gallery">
+
+  <img src="images/urbana1.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/urbana2.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/urbana3.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/urbana4.jfif" onclick="abrirLightbox(this.src)">
+<img src="images/WhatsApp Image 2026-05-14 at 12.51.18.jpeg" onclick="abrirLightbox(this.src)">
+  <img src="images/urbana6.jfif" onclick="abrirLightbox(this.src)">
+      </div>
+      <!-- <div class="project-detail-info">
+        <h2>MODA URBANA</h2>
+        <p>
+          Serie fotográfica enfocada en estética urbana,
+          composición y dirección visual.
+        </p>
+        <p>
+          Aquí puedes agregar concepto,
+          locación y resultados.
+        </p>
+      </div> -->
+    </div>
+  </section>
+  <section class="project-detail" id="proyecto-producto">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">PRODUCTO</h2>
+      <div class="project-gallery">
+
+  <img src="images/producto1.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/producto6.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/producto2.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/producto3.jfif" onclick="abrirLightbox(this.src)">
+<img src="images/producto4.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/producto5.jfif" onclick="abrirLightbox(this.src)">
+      </div>
+
+      <!-- <div class="project-detail-info">
+        <h2>PRODUCTO</h2>
+        <p>
+          Proyecto de fotografía aplicado
+          a presentación visual del producto.
+        </p>
+        <p>
+          Agrega aquí iluminación,
+          proceso y resultados.
+        </p>
+      </div> -->
+    </div>
+  </section>
+  <section class="project-detail" id="proyecto-moda-sostenible">
+    <div class="project-detail-container">
+      <h2 class="vertical-title-fixed">moda sostenible</h2>
+      <div class="project-gallery">
+
+  <img src="images/sostenibel1.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/sostenibel14.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/sostenibel5.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/sostenible2.jfif" onclick="abrirLightbox(this.src)">
+<img src="images/sostenible3.jfif" onclick="abrirLightbox(this.src)">
+  <img src="images/WhatsApp Image 2026-04-17 at 16.22.41.jpeg" onclick="abrirLightbox(this.src)">
+      </div>
+      <!-- <div class="project-detail-info">
+        <h2>MODA SOSTENIBLE</h2>
+        <p>
+          Proyecto fotográfico orientado
+          a narrativa visual y concepto.
+        </p>
+        <p>
+          Aquí puedes incluir referencias,
+          proceso y piezas finales.
+        </p>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- Sobre Mi Section -->
+  <section class="section section-light" id="sobre-mi">
+    <div class="section-container">
+      <h2 class="vertical-title">SOBRE MI</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <h3>YULI OCHOA - YUL</h3>
+          <p>Diseñadora gráfica en formación especializada en ilustración y diseño 3D me interesa crear piezas visuales
+            que no solo sean estéticamente atractivas si no que también comuniquen de manera clara.</p>
+          <p>Me enfoco en comprender a fondo cada marca y concepto, explorando su identidad propósito y público para
+            desarrollar soluciones visuales y coherentes y con intención. Disfruto el proceso creativo y el detalle
+            buscando siempre aportar valor y generar experiencia significativa al cliente.</p>
+        </div>
+        <div class="about-image">
+          <img src="images/yulitalamaslinda.png" alt="Yuli Ochoa">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto Section -->
+  <section class="section section-contact" id="contacto">
+    <h2 class="contact-title">CONTACTAME</h2>
+    <div class="contact-info">
+      <div class="contact-item">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <a href="mailto:yuliochoa78@gmail.com">yuliochoa78@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+          </path>
+        </svg>
+        <a href="tel:3118362654">3118362654</a>
+      </div>
+      <div class="contact-social">
+        <a href="https://instagram.com/yuliy8a" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>yuliy8a</span>
+        </a>
+        <a href="https://facebook.com/yuliy8a" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+          <span>yuliy8a</span>
+        </a>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>&copy; 2026 YUL</p>
+    </footer>
+  </section>
+
+  <script>
+    // Menu toggle functionality
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+
+    menuToggle.addEventListener('click', function () {
+      this.classList.toggle('active');
+      mobileNav.classList.toggle('active');
+    });
+
+    // Close menu when clicking on a link
+    const navLinks = document.querySelectorAll('.mobile-nav a');
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        mobileNav.classList.remove('active');
+        document
+          .querySelectorAll('.project-detail')
+          .forEach(section => {
+            section.classList.remove('active');
+          });
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+    function mostrarProyecto(id) {
+      document
+        .querySelectorAll('.project-detail')
+        .forEach(section => {
+          section.classList.remove('active');
+        });
+      document
+        .getElementById(id)
+        .classList
+        .add("active");
+    }
+
+    function cerrarProyecto(id) {
+
+      document
+        .getElementById(id)
+        .classList
+        .remove("active");
+
+    }
+    function abrirLightbox(src) {
+  const lightbox = document.getElementById("lightbox");
+  const img = document.getElementById("lightbox-img");
+
+  img.src = src;
+  lightbox.classList.add("active");
+}
+
+function cerrarLightbox() {
+  document.getElementById("lightbox").classList.remove("active");
+}
+const header = document.querySelector(".header");
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+
+        header.classList.remove("dark", "teal", "purple", "white");
+
+        if (id === "inicio") {
+          header.classList.add("dark");
+        }
+
+        if (id === "diseno-3d") {
+          header.classList.add("purple");
+        }
+
+        if (id === "ilustracion") {
+          header.classList.add("teal");
+        }
+
+        if (id === "fotografia") {
+          header.classList.add("white");
+        }
+
+        if (id === "contacto") {
+          header.classList.add("purple");
+        }
+      }
+    });
+  },
+  {
+    threshold: 0.6
+  }
+);
+
+sections.forEach((section) => observer.observe(section));
+  </script>
+</body>
+
+</html>
